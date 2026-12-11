@@ -1,0 +1,16 @@
+numpy
+scipy
+networkx
+tqdm
+matplotlib
+ipython
+jupyter
+pennylane
+pennylane-ionq
+pennylane-qiskit
+qiskit
+qiskit-aer
+qiskit-ibm-runtime
+qiskit-ionq
+# Default CUDA 12.x wheel. Replace with the CuPy wheel matching your CUDA version if needed.
+cupy-cuda12x
